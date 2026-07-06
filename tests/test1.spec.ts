@@ -31,4 +31,4 @@ test('my first test', async ({ page }) => {
   await expect(page.getByRole('checkbox', {name:'Water'})).toBeChecked();
   await expect(page.getByRole('radio', {name:'Red'})).toBeChecked();
   await expect(page.getByRole('combobox', {name:''})).toHaveValue('yes');
-});
+  console.log("Git");
