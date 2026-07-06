@@ -1,0 +1,30 @@
+<testsuites id="" name="" tests="4" failures="0" skipped="0" errors="0" time="32.810411">
+<testsuite name="auth.setup.ts" timestamp="2026-07-03T19:03:33.482Z" hostname="setup" tests="1" failures="0" skipped="0" time="4.772" errors="0">
+<testcase name="Authenticate User" classname="auth.setup.ts" time="4.772">
+</testcase>
+</testsuite>
+<testsuite name="test1.spec.ts" timestamp="2026-07-03T19:03:33.482Z" hostname="chromium" tests="1" failures="0" skipped="0" time="6.996" errors="0">
+<testcase name="my first test" classname="test1.spec.ts" time="6.996">
+<system-out>
+<![CDATA[Selenium
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="test1.spec.ts" timestamp="2026-07-03T19:03:33.482Z" hostname="firefox" tests="1" failures="0" skipped="0" time="12.631" errors="0">
+<testcase name="my first test" classname="test1.spec.ts" time="12.631">
+<system-out>
+<![CDATA[Selenium
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="test1.spec.ts" timestamp="2026-07-03T19:03:33.482Z" hostname="webkit" tests="1" failures="0" skipped="0" time="8.328" errors="0">
+<testcase name="my first test" classname="test1.spec.ts" time="8.328">
+<system-out>
+<![CDATA[Selenium
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

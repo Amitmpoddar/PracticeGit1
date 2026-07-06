@@ -1,0 +1,65 @@
+{
+  "name": "playwright-automation-framework",
+  "version": "1.0.0",
+  "description": "Enterprise Playwright Automation Framework",
+  "private": true,
+
+  "scripts": {
+
+    "test": "playwright test",
+
+    "smoke": "playwright test --grep @smoke",
+
+    "sanity": "playwright test --grep @sanity",
+
+    "regression": "playwright test --grep @regression",
+
+    "chrome": "playwright test --project=chromium",
+
+    "firefox": "playwright test --project=firefox",
+
+    "webkit": "playwright test --project=webkit",
+
+    "qa": "cross-env TEST_ENV=qa playwright test",
+
+    "uat": "cross-env TEST_ENV=uat playwright test",
+
+    "prod": "cross-env TEST_ENV=prod playwright test",
+
+    "qa-smoke": "cross-env TEST_ENV=qa playwright test --project=chromium --grep @smoke",
+
+    "qa-sanity": "cross-env TEST_ENV=qa playwright test --project=chromium --grep @sanity",
+
+    "qa-regression": "cross-env TEST_ENV=qa playwright test --project=chromium --grep @regression",
+
+    "uat-regression": "cross-env TEST_ENV=uat playwright test --project=firefox --grep @regression",
+
+    "prod-smoke": "cross-env TEST_ENV=prod playwright test --project=chromium --grep @smoke",
+
+    "report": "playwright show-report",
+
+    "trace": "playwright show-trace",
+
+    "install:browsers": "playwright install",
+
+    "install:browsers:deps": "playwright install --with-deps"
+
+  },
+
+  "devDependencies": {
+
+    "@playwright/test": "^1.55.0",
+
+    "@types/node": "^24.0.0",
+
+    "dotenv": "^16.4.7",
+
+    "cross-env": "^7.0.3",
+
+    "typescript": "^5.8.3",
+
+    "ts-node": "^10.9.2"
+
+  }
+
+}
